@@ -1,0 +1,38 @@
+html {
+font-size: 62.5%;
+}
+body {
+font-size: 16px;
+font-family: 'Roboto', sans-serif;
+}
+h1 span {
+font-size: 0.6em;
+color: #1750a1;
+}
+
+body{
+
+    background-color: rgba(239, 247, 247, 0.962);
+    color: rgb(10, 1, 1);
+}
+
+h2 {
+color: rgb(200, 30, 30);
+}
+
+h3 {
+color: #ff9900;
+text-align: center;
+}
+
+.titol {
+color: #1750a1;
+text-align: center;
+font-size: 3.8rem;
+}
+
+.titol span {
+color: #2e9e5b;
+font-size: 2rem;
+}
+
